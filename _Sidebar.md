@@ -1,4 +1,5 @@
 Navigation
 
 - [[Home]]
-- [[2beCreated]](2beCreated#A-section)
+- [[2beCreated]]
+  - [[2beCreated]](2beCreated#A-section)
