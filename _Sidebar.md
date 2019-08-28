@@ -1,5 +1,5 @@
 Navigation
 
 - [[Home]]
-- [[2beCreated]]
-  + [A-section](2beCreated#A-section)
+- [[A better name]]
+  + [A-section](A-better-name#A-section)
