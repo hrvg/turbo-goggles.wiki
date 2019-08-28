@@ -2,4 +2,4 @@ Navigation
 
 - [[Home]]
 - [[2beCreated]]
-  + [[2beCreated]](2beCreated#A-section)
+  + [[A-section]](2beCreated#A-section)
